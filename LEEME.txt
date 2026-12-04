@@ -1,7 +1,13 @@
-APP DE LOS 10 AVANCES TECNOLÓGICOS
+APP «GENEALOGÍA DE LA TECNOLOGÍA» — VERSIÓN 3
 
-1. Abre index.html para navegar por los temas sin conexión.
-2. La carpeta completa mantiene las imágenes QR y los archivos necesarios.
-3. Para instalarla como app en el celular, publica toda la carpeta en un hosting HTTPS (GitHub Pages, Netlify, etc.) y usa la opción del navegador «Agregar a pantalla de inicio».
-4. Para escanear QR con la cámara usa Chrome en Android compatible, con HTTPS. Hay una alternativa para escribir el texto del código manualmente.
-5. Cada QR codifica «avance:tema», pensado para el lector integrado en esta app; NO es un enlace a internet.
+1. Abre index.html para explorar las 43 tecnologías del esquema, ordenadas en las cinco capas de la genealogía (Prehistoria; Neolítico y escritura; Rueda, imprenta y vapor; Electricidad; Era digital).
+2. Cada ficha muestra la época, un resumen, su lugar en la genealogía (qué la hizo posible, qué hizo posible, de qué depende, qué transforma y con qué se retroalimenta) y sus consecuencias positivas y negativas en cuatro ámbitos: social, ecológico, cultural y corporal. Las tecnologías de la genealogía son enlaces: tócalas para ir a su ficha.
+3. Las tecnologías marcadas con ★ son puntos de quiebre (las que aparecen en elipse en el esquema).
+4. En «Códigos QR» cada imagen corresponde exclusivamente a la tecnología que figura en su etiqueta. Son los mismos 43 QR del esquema impreso (carpeta qr/).
+5. En «Escanear QR», mantén el QR enfocado y visible durante 2 segundos continuos. El contador se reinicia si se pierde el QR o se detecta otro distinto.
+6. El lector usa el detector nativo del navegador cuando existe (Chrome en Android) y, si no, un lector incorporado (jsQR), por lo que también funciona en iPhone y en otros navegadores.
+7. Para usar la cámara, publica toda la carpeta en un hosting HTTPS (por ejemplo, GitHub Pages o Netlify).
+8. Los QR contienen textos como «ALEPH-ITEM:01-01», «ALEPH-TECH:fuego» o «avance:ceramica», NO enlaces de internet. Los códigos antiguos de la versión 2 («avance:fuego», «avance:piedra», etc.) siguen funcionando.
+9. También puedes escribir manualmente el código para abrir la ficha.
+
+Créditos: iconos de Lucide (licencia ISC) y diseños propios; tipografía Source Sans 3 (SIL Open Font License, ver fonts/OFL.txt); lector QR jsQR (licencia Apache 2.0).
